@@ -53,7 +53,7 @@ blob_fixups: blob_fixups_user_type = {
     ('system_ext/lib64/libcamera_algoup_jni.xiaomi.so', 'system_ext/lib64/libcamera_mianode_jni.xiaomi.so'): blob_fixup()
         .sig_replace('a8 02 40 f9 e2 03 00 91 41 00 80 52 e0 03 15 aa 08 a9 40 f9 e3 03 1f 2a 00 01 3f d6', 'a0 42 00 91 08 4c 40 f9 a1 01 80 52 42 00 80 52 00 01 3f d6 1f 20 03 d5 1f 20 03 d5'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
-        .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
+        .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V6-cpp.so'),
     'system_ext/priv-app/MiuiCamera/MiuiCamera.apk': blob_fixup()
         .apktool_patch('blob-patches/MiuiCamera'),
     'vendor/etc/camera/camxoverridesettings.txt': blob_fixup()
