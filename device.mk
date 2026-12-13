@@ -65,6 +65,11 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
 $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.miatoll)
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/permissions/default-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/default-permissions/default-permissions-miuicamera.xml \
+    $(LOCAL_PATH)/permissions/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-miuicamera.xml \
+    $(LOCAL_PATH)/permissions/privapp-permissions-miuiextraphoto.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-miuiextraphoto.xml
+
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 

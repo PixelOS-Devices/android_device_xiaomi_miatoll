@@ -15,6 +15,8 @@ static const variant_info_t curtanain_info = {
     .device = "curtana",
     .model = "Redmi Note 10 Lite",
     .build_fingerprint = "Redmi/curtana_in1/curtana:12/RKQ1.211019.001/V14.0.5.0.SJWINRF:user/release-keys",
+
+    .mod_device = "curtana_in_global",
 };
 
 static const variant_info_t curtana_info = {
@@ -24,6 +26,8 @@ static const variant_info_t curtana_info = {
     .device = "curtana",
     .model = "Redmi Note 9S",
     .build_fingerprint = "Redmi/curtana_global/curtana:12/RKQ1.211019.001/V14.0.4.0.SJWMIXM:user/release-keys",
+
+    .mod_device = "curtana_global",
 };
 
 static const variant_info_t excalibur_info = {
@@ -33,6 +37,8 @@ static const variant_info_t excalibur_info = {
     .device = "excalibur",
     .model = "Redmi Note 9 Pro Max",
     .build_fingerprint = "Redmi/excalibur_in/excalibur:12/RKQ1.211019.001/V14.0.2.0.SJXINXM:user/release-keys",
+
+    .mod_device = "excalibur_in_global",
 };
 
 static const variant_info_t gram_info = {
@@ -42,6 +48,8 @@ static const variant_info_t gram_info = {
     .device = "gram",
     .model = "POCO M2 Pro",
     .build_fingerprint = "POCO/gram_in/gram:12/RKQ1.211019.001/V14.0.5.0.SJPINXM:user/release-keys",
+
+    .mod_device = "gram_in_global",
 };
 
 static const variant_info_t joyeuse_info = {
@@ -51,6 +59,8 @@ static const variant_info_t joyeuse_info = {
     .device = "joyeuse",
     .model = "Redmi Note 9 Pro",
     .build_fingerprint = "Redmi/joyeuse_global/joyeuse:12/RKQ1.211019.001/V14.0.3.0.SJZMIXM:user/release-keys",
+
+    .mod_device = "joyeuse_global",
 };
 
 static const std::vector<variant_info_t> variants = {
